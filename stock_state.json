@@ -1,5 +1,5 @@
 {
-  "failures": 20,
+  "failures": 21,
   "heartbeat_at": "2026-12-01T23:50:12+00:00",
   "status": "out",
   "last_failure_alert_at": "2026-12-06T08:13:28+00:00"
